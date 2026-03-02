@@ -1,0 +1,31 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/app/page": [
+      "static/media/PPEditorialNew_Ultralight_BF644b21500d0c0-s.p.682d4332.otf",
+      "static/media/PPEditorialNew_UltralightItalic_BF644b214ff1e9b-s.p.fca85b81.otf",
+      "static/media/PPEditorialNew_Regular_BF644b214ff145f-s.p.a670947c.otf",
+      "static/media/PPEditorialNew_Ultrabold_BF644b21500840c-s.p.52ce8704.otf",
+      "static/media/Switzer_Thin-s.p.09256654.otf",
+      "static/media/Switzer_ThinItalic-s.p.1b56ae52.otf",
+      "static/media/Switzer_Extralight-s.p.c79b8a07.otf",
+      "static/media/Switzer_ExtralightItalic-s.p.bc3a0e4c.otf",
+      "static/media/Switzer_Light-s.p.f0e25587.otf",
+      "static/media/Switzer_LightItalic-s.p.a6ffad93.otf",
+      "static/media/Switzer_Regular-s.p.748c42cb.otf",
+      "static/media/Switzer_Italic-s.p.d88480e0.otf",
+      "static/media/Switzer_Medium-s.p.9d09a603.otf",
+      "static/media/Switzer_MediumItalic-s.p.7184b94f.otf",
+      "static/media/Switzer_Semibold-s.p.edf66e20.otf",
+      "static/media/Switzer_SemiboldItalic-s.p.e1c974c0.otf",
+      "static/media/Switzer_Bold-s.p.baee96c9.otf",
+      "static/media/Switzer_BoldItalic-s.p.b8875e0c.otf",
+      "static/media/Switzer_Extrabold-s.p.e2b09c72.otf",
+      "static/media/Switzer_ExtraboldItalic-s.p.61551218.otf",
+      "static/media/Switzer_Black-s.p.4a5df772.otf",
+      "static/media/Switzer_BlackItalic-s.p.f407bc8b.otf"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

@@ -4,8 +4,11 @@ import { useEffect } from "react";
 
 export default function Cursor() {
   useEffect(() => {
-    const cursor = document.getElementById("cursor");
-    if (!cursor) return;
+    const cursorEl = document.getElementById("cursor");
+    if (!cursorEl) return;
+
+    // ✅ From here on, TypeScript knows this is NOT null
+    const cursor = cursorEl as HTMLElement;
 
     let x = -999;
     let y = -999;
@@ -35,7 +38,6 @@ export default function Cursor() {
       }
     }
 
-    // Event delegation: works even for links/buttons added later
     function isInteractive(el: Element | null) {
       if (!el) return false;
       return Boolean(
